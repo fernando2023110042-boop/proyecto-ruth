@@ -1,0 +1,19 @@
+# Python basura
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# Entorno de desarrollo
+.vs/
+.vscode/
+out/
+build/
+
+# Modelos pesados (Vosk se descarga aparte, no se sube al Git)
+modelos/vosk-es/
+
+# Archivos temporales de sistema
+Thumbs.db
+desktop.ini
